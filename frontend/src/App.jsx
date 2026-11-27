@@ -66,14 +66,21 @@ function Layout({ children }) {
           <ul>{LINKS.map(([to, k]) => <li key={to}>{pathname === '/'
             ? <a href={'#' + k} className={spy === k ? 'active' : ''} onClick={(e) => { e.preventDefault(); const el = document.getElementById('sec-' + k); if (el) el.scrollIntoView({ behavior: 'smooth' }) }}>{l[k]}</a>
             : <NavLink to={to} end={to === '/'}>{l[k]}</NavLink>}</li>)}</ul>
+        <div className="menu-acts">
+          {user
+            ? <><Link className="btn" to="/account">{user.username}</Link><button className="btn" onClick={() => { logout(); nav('/') }}>{t('logout')}</button></>
+            : <><Link className="btn l" to="/login">{t('login')}</Link><Link className="btn" to="/register">{t('register')}</Link></>}
+          <button className="btn" onClick={() => setDark(!dark)}>{dark ? 'Light mode' : 'Dark mode'}</button>
+        </div>
         </nav>
         <div className="acts">
           
-          <button className="ib" onClick={() => setDark(!dark)} aria-label="Theme">{'\u25D0'}</button>
+          <button className="ib hide-sm" onClick={() => setDark(!dark)} aria-label="Theme">{'\u25D0'}</button>
           <Link className="ib" to="/cart" aria-label={t('cart')}>{'\u{1F6D2}'}{count > 0 && <span className="cnt">{count}</span>}</Link>
           {user
             ? <><Link className="btn hide-m" to="/account">{user.username}</Link><button className="btn hide-m" onClick={() => { logout(); nav('/') }}>{t('logout')}</button></>
             : <><Link className="btn hide-m" to="/login">{t('login')}</Link><Link className="btn l hide-m" to="/register">{t('register')}</Link></>}
+          <Link className="ib show-sm" to={user ? '/account' : '/login'} aria-label={user ? 'Account' : 'Login'}>{'\u{1F464}'}</Link>
           <button className="ib burger" onClick={() => setOpen(!open)} aria-label="Menu">{'\u2630'}</button>
         </div>
       </div></header>

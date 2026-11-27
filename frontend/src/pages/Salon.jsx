@@ -41,7 +41,7 @@ export default function Salon() {
         <form className="card form" onSubmit={submit}>
           <h3>{t('bookT')}</h3>
           {!user ? <p><Link to="/login">{t('loginFirst')}</Link></p> : <>
-            <label>{t('service')}<select required value={f.service} onChange={(e) => setF({ ...f, service: e.target.value })}><option value="" />{s.services.map((v) => <option key={v.id} value={v.id}>{v.name} - {tsh(v.price)}</option>)}</select></label>
+            <label>{t('service')}<select required value={f.service} onChange={(e) => setF({ ...f, service: e.target.value })}><option value="" />{s.services.map((v) => <option key={v.id} value={v.id}>{v.name}, {tsh(v.price)}</option>)}</select></label>
             <label>{t('when')}<input type="datetime-local" required value={f.scheduled_at} onChange={(e) => setF({ ...f, scheduled_at: e.target.value })} /></label>
             <label className="chk"><input type="checkbox" checked={f.at_home} onChange={(e) => setF({ ...f, at_home: e.target.checked })} /> {t('atHome')}</label>
             {f.at_home && <label>{t('address')}<input required value={f.address} onChange={(e) => setF({ ...f, address: e.target.value })} /></label>}

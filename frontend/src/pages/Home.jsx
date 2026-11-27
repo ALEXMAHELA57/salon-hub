@@ -17,14 +17,14 @@ const H = {
     dirT: ['Find a trusted', 'salon near you'], dirP: 'Every listing is reviewed by our team. Own a salon or barbershop? Register free and we will verify it.',
     regSalon: 'Register your salon', browse: 'Browse the directory',
     evT: ['Upcoming', 'events'], allEv: 'All events', edT: ['Latest from', 'education'], allEd: 'View all articles',
-    joinT: ['Be part of the', 'Salon Hub community.'], joinP: 'Customer, professional or seller - there is a place for you.',
+    joinT: ['Be part of the', 'Salon Hub community.'], joinP: 'Customer, professional or seller, there is a place for you.',
     cust: 'I\'m a customer', custP: 'Find services, book visits, shop products and vote for your favourites.', custB: 'Create account',
     pro: 'I\'m a professional', proP: 'Register a salon or offer services. Free to join, verified by our team.', proB: 'Register your salon',
     sel: 'I\'m a seller', selP: 'Apply to sell salon equipment and beauty products on the marketplace.', selB: 'Apply to sell',
     faqT: ['Common', 'questions'], pay: 'Payments methods:',
     faq: [['Is it free to list my salon?', 'Yes. Registering a salon or barbershop is free. Our team calls the owner to verify before the listing goes live.'], ['How are professionals approved?', 'Every professional account is reviewed by an administrator before it appears on the platform.'], ['How can I pay?', 'Mobile money and bank payments are planned. Details will be announced as they launch.'], ['How does award voting work?', 'Open a category, review the nominees and vote. You need a verified phone number, and you get one vote per category.']],
     nearby: 'Professional nearby', verified: 'Verified service provider', door: 'Professional at your door', bookVisit: 'BOOK A VISIT', tools: 'Tools for every professional.', mp: 'SALON HUB MARKETPLACE', soon: 'Coming soon',
-    eco: [[E.cut, '/directory', 'Book a professional', 'Request a barber, hairdresser or salon professional.'], [E.bag, '/shop', 'Shop salon equipment', 'Grooming tools and beauty products from approved sellers.'], [E.cup, '/awards', 'Awards & voting', 'Explore categories and support your favourite professionals.'], [E.mega, '/contact', 'Promote your business', 'Reach customers through scheduled, paid advertising.'], [E.pin, '/directory', 'Salon directory', 'List your business free; our team verifies every listing.'], [E.cap, '/learn', 'Training & education', 'Tips, tutorials and insights from industry experts.'], [E.tix, '/events', 'Events & galas', 'Masterclasses, launches and the awards gala.'], [E.hand, '/register', 'Join the community', 'Customer, professional or seller - there is a place for you.']],
+    eco: [[E.cut, '/directory', 'Book a professional', 'Request a barber, hairdresser or salon professional.'], [E.bag, '/shop', 'Shop salon equipment', 'Grooming tools and beauty products from approved sellers.'], [E.cup, '/awards', 'Awards & voting', 'Explore categories and support your favourite professionals.'], [E.mega, '/contact', 'Promote your business', 'Reach customers through scheduled, paid advertising.'], [E.pin, '/directory', 'Salon directory', 'List your business free; our team verifies every listing.'], [E.cap, '/learn', 'Training & education', 'Tips, tutorials and insights from industry experts.'], [E.tix, '/events', 'Events & galas', 'Masterclasses, launches and the awards gala.'], [E.hand, '/register', 'Join the community', 'Customer, professional or seller, there is a place for you.']],
   },
   sw: {
     svc: 'Huduma zote', stats: ['Nchi za Afrika', 'Aina za biashara', 'Vipengele vya tuzo', 'Usajili bure'],
@@ -34,14 +34,14 @@ const H = {
     dirT: ['Pata saluni', 'unayoiamini karibu nawe'], dirP: 'Kila saluni hukaguliwa na timu yetu. Una saluni au kinyozi? Jisajili bure nasi tutaihakiki.',
     regSalon: 'Sajili saluni yako', browse: 'Tazama saraka',
     evT: ['Matukio', 'yajayo'], allEv: 'Matukio yote', edT: ['Mpya kutoka', 'elimu'], allEd: 'Makala zote',
-    joinT: ['Kuwa sehemu ya', 'jamii ya Salon Hub.'], joinP: 'Mteja, mtaalamu au muuzaji - kuna nafasi kwako.',
+    joinT: ['Kuwa sehemu ya', 'jamii ya Salon Hub.'], joinP: 'Mteja, mtaalamu au muuzaji, kuna nafasi kwako.',
     cust: 'Mimi ni mteja', custP: 'Pata huduma, weka miadi, nunua bidhaa na wapigie kura unaowapenda.', custB: 'Fungua akaunti',
     pro: 'Mimi ni mtaalamu', proP: 'Sajili saluni au toa huduma. Bure kujiunga, inahakikiwa na timu yetu.', proB: 'Sajili saluni yako',
     sel: 'Mimi ni muuzaji', selP: 'Omba kuuza vifaa vya saluni na bidhaa za urembo sokoni.', selB: 'Omba kuuza',
     faqT: ['Maswali', 'ya mara kwa mara'], pay: 'Malipo yamepangwa:',
     faq: [['Je, kusajili saluni ni bure?', 'Ndiyo. Kusajili saluni au kinyozi ni bure. Timu yetu humpigia mmiliki simu kuhakiki kabla ya kuonekana.'], ['Wataalamu huidhinishwaje?', 'Kila akaunti ya mtaalamu hukaguliwa na msimamizi kabla ya kuonekana kwenye jukwaa.'], ['Ninaweza kulipaje?', 'Pesa ya simu na benki zimepangwa. Maelezo yatatangazwa yatakapozinduliwa.'], ['Kupiga kura kunafanyaje kazi?', 'Fungua kipengele, angalia walioteuliwa kisha piga kura. Unahitaji kuthibitisha namba ya simu, na kura moja kwa kila kipengele.']],
     nearby: 'Mtaalamu aliye karibu', verified: 'Mtoa huduma aliyethibitishwa', door: 'Mtaalamu mlangoni kwako', bookVisit: 'WEKA MIADI', tools: 'Zana kwa kila mtaalamu.', mp: 'SOKO LA SALON HUB', soon: 'Inakuja hivi karibuni',
-    eco: [[E.cut, '/directory', 'Weka miadi na mtaalamu', 'Omba kinyozi, msusi au mtaalamu wa saluni.'], [E.bag, '/shop', 'Nunua vifaa vya saluni', 'Zana na bidhaa za urembo kutoka kwa wauzaji walioidhinishwa.'], [E.cup, '/awards', 'Tuzo na kura', 'Tazama vipengele na wasaidie wataalamu unaowapenda.'], [E.mega, '/contact', 'Tangaza biashara yako', 'Wafikie wateja kupitia matangazo yaliyopangwa ya kulipia.'], [E.pin, '/directory', 'Saraka ya saluni', 'Sajili biashara bure; timu yetu huhakiki kila saluni.'], [E.cap, '/learn', 'Mafunzo na elimu', 'Vidokezo na mafunzo kutoka kwa wataalamu.'], [E.tix, '/events', 'Matukio na sherehe', 'Semina, uzinduzi na sherehe za tuzo.'], [E.hand, '/register', 'Jiunge na jamii', 'Mteja, mtaalamu au muuzaji - kuna nafasi kwako.']],
+    eco: [[E.cut, '/directory', 'Weka miadi na mtaalamu', 'Omba kinyozi, msusi au mtaalamu wa saluni.'], [E.bag, '/shop', 'Nunua vifaa vya saluni', 'Zana na bidhaa za urembo kutoka kwa wauzaji walioidhinishwa.'], [E.cup, '/awards', 'Tuzo na kura', 'Tazama vipengele na wasaidie wataalamu unaowapenda.'], [E.mega, '/contact', 'Tangaza biashara yako', 'Wafikie wateja kupitia matangazo yaliyopangwa ya kulipia.'], [E.pin, '/directory', 'Saraka ya saluni', 'Sajili biashara bure; timu yetu huhakiki kila saluni.'], [E.cap, '/learn', 'Mafunzo na elimu', 'Vidokezo na mafunzo kutoka kwa wataalamu.'], [E.tix, '/events', 'Matukio na sherehe', 'Semina, uzinduzi na sherehe za tuzo.'], [E.hand, '/register', 'Jiunge na jamii', 'Mteja, mtaalamu au muuzaji, kuna nafasi kwako.']],
   },
 }
 
@@ -166,7 +166,7 @@ export default function Home() {
           {salons.map((s) => (
             <Link to={`/salon/${s.id}`} className="sal" key={s.id}>
               {s.logo ? <img className="thumb" src={s.logo} alt="" /> : <div className="ic">{s.name[0]}</div>}
-              <div><b>{s.name}</b><small style={{ display: 'block' }}>{s.business_type} - {s.city}</small></div><span className="t" style={{ marginLeft: 'auto' }}>{E.ok}</span>
+              <div><b>{s.name}</b><small style={{ display: 'block' }}>{s.business_type}, {s.city}</small></div><span className="t" style={{ marginLeft: 'auto' }}>{E.ok}</span>
             </Link>
           ))}
         </div>
@@ -184,7 +184,7 @@ export default function Home() {
       <Card><div className="w">
         <i className="spy" data-nav="edu" data-id="sec-edu" hidden></i><Head eyebrow={t('learn')} title={h.edT} right={<Link className="btn" to="/learn">{h.allEd} {E.arr}</Link>} />
         {!arts.length && <p className="lead">{h.none}</p>}
-        <div className="g3">{arts.map((a) => <Link to={`/learn?open=${a.id}`} className="art" key={a.id}><span className="tag">{a.category.toUpperCase()}</span><h3>{a.title}</h3><p>{a.author_name} - {new Date(a.created).toLocaleDateString()}</p></Link>)}</div>
+        <div className="g3">{arts.map((a) => <Link to={`/learn?open=${a.id}`} className="art" key={a.id}><span className="tag">{a.category.toUpperCase()}</span><h3>{a.title}</h3><p>{a.author_name}, {new Date(a.created).toLocaleDateString()}</p></Link>)}</div>
       </div></Card>
 
       <Card className="alt"><div className="w">

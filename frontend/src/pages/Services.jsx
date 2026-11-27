@@ -9,7 +9,7 @@ const ITEMS = [
   ['\u{1F4CD}', '/directory', ['Salon directory', 'Saraka ya saluni'], ['List your business free; our team verifies every listing.', 'Sajili biashara bure; timu yetu huhakiki kila saluni.']],
   ['\u{1F393}', '/learn', ['Training & education', 'Mafunzo na elimu'], ['Tips, tutorials and insights from industry experts.', 'Vidokezo na mafunzo kutoka kwa wataalamu.']],
   ['\u{1F39F}', '/events', ['Events & galas', 'Matukio na sherehe'], ['Masterclasses, launches and the awards gala.', 'Semina, uzinduzi na sherehe za tuzo.']],
-  ['\u{1F91D}', '/register', ['Join the community', 'Jiunge na jamii'], ['Customer, professional or seller - there is a place for you.', 'Mteja, mtaalamu au muuzaji - kuna nafasi kwako.']],
+  ['\u{1F91D}', '/register', ['Join the community', 'Jiunge na jamii'], ['Customer, professional or seller, there is a place for you.', 'Mteja, mtaalamu au muuzaji, kuna nafasi kwako.']],
 ]
 
 export default function Services() {

@@ -32,7 +32,8 @@ async function send(path, { method = 'GET', body, auth = true } = {}) {
 }
 
 export async function api(path, opts = {}) {
-  let r = await send(path, opts)
+  let r
+  try { r = await send(path, opts) } catch { const e = new Error('Cannot reach the server right now. It may be waking up, so please wait a few seconds and try again.'); e.status = 0; throw e }
   if (r.status === 401 && tokens?.refresh && opts.auth !== false) {
     const rr = await send('/auth/token/refresh/', { method: 'POST', body: { refresh: tokens.refresh }, auth: false })
     if (rr.ok) {

@@ -137,3 +137,8 @@ input.bad,select.bad,:root[data-theme="dark"] input.bad{border-color:#b3392b;bac
 input::placeholder{color:var(--mut);opacity:.55}
 /* no eyebrow */
 .eyebrow{display:none!important}
+
+/* mobile v1 */
+.show-sm{display:none}.menu-acts{display:none}
+@media(max-width:940px){.show-sm{display:grid}.menu-acts{display:flex;flex-direction:column;gap:10px;margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}.menu-acts .btn{justify-content:center}}
+@media(max-width:520px){.hide-sm{display:none}.acts{gap:6px}.nav{gap:8px}}

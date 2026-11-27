@@ -5,7 +5,7 @@ const D = {
     home: 'Home', services: 'Services', shop: 'Shop', awards: 'Awards', directory: 'Directory', events: 'Events', learn: 'Learn',
     login: 'Login', register: 'Register', logout: 'Logout', account: 'Account', cart: 'Cart', dashboard: 'Dashboard',
     h1a: 'Your style.', h1b: 'Your business.', h1c: 'All in one place.',
-    heroP: 'Book trusted barbers and stylists, shop professional equipment, vote for Africa’s best talent and grow your salon — all with one Salon Hub account.',
+    heroP: 'Book trusted barbers and stylists, shop professional equipment, vote for Africa’s best talent and grow your salon, all with one Salon Hub account.',
     find: 'Find a pro', where: 'Your location (e.g. Mbeya)', all: 'All types',
     ecoT: 'More than a salon. A whole ecosystem.', how: 'How it works',
     s1: 'Search & compare', s1p: 'Pick a service and location. See verified professionals and prices.',
