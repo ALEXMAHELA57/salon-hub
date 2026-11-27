@@ -86,7 +86,7 @@ function Layout({ children }) {
           <div><h4>Salon Hub</h4><ul><li><Link to="/events">{l.events}</Link></li><li><Link to="/learn">{l.edu}</Link></li><li><Link to="/contact">{l.contact}</Link></li></ul></div>
           <div><h4>{l.contact}</h4><ul><li>Dar es Salaam, Tanzania</li><li>+255 756 909 909</li><li>info@salonhub.co.tz</li></ul></div>
         </div>
-        <div className="fb"><span>{'\u00A9'} 2026 Salon Hub. All rights reserved.</span><span>Early platform preview</span></div>
+        <div className="fb"><span>{'\u00A9'} 2026 Salon Hub. All rights reserved.</span><span></span></div>
       </div></footer>
       <a className="wa" href="https://wa.me/255756909909" aria-label="WhatsApp">{'\u{1F4AC}'}</a>
     </>
