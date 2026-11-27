@@ -12,6 +12,10 @@ SECRET_KEY = os.getenv('SECRET_KEY', 'dev-insecure-change-me')
 if not DEBUG and SECRET_KEY == 'dev-insecure-change-me':
     raise RuntimeError('Set SECRET_KEY when DEBUG=0')
 ALLOWED_HOSTS = [h for h in os.getenv('ALLOWED_HOSTS', 'localhost,127.0.0.1').split(',') if h]
+# Render sets this automatically to the service's public hostname.
+RENDER_HOST = os.getenv('RENDER_EXTERNAL_HOSTNAME')
+if RENDER_HOST:
+    ALLOWED_HOSTS.append(RENDER_HOST)
 
 INSTALLED_APPS = [
     'django.contrib.admin', 'django.contrib.auth', 'django.contrib.contenttypes',
@@ -90,3 +94,12 @@ if os.getenv('CLOUDINARY_URL'):
         'staticfiles': {'BACKEND': 'whitenoise.storage.CompressedManifestStaticFilesStorage'},
     }
 DATA_UPLOAD_MAX_MEMORY_SIZE = 5 * 1024 * 1024
+
+# Production (HTTPS behind Render's proxy)
+CSRF_TRUSTED_ORIGINS = [o for o in os.getenv('CSRF_TRUSTED_ORIGINS', '').split(',') if o]
+if RENDER_HOST:
+    CSRF_TRUSTED_ORIGINS.append('https://' + RENDER_HOST)
+if not DEBUG:
+    SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
+    SESSION_COOKIE_SECURE = True
+    CSRF_COOKIE_SECURE = True
