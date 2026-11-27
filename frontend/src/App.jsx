@@ -18,7 +18,7 @@ import Dashboard from './pages/Dashboard.jsx'
 
 const DOT = ' \u00B7 '
 const L = {
-  en: { home: 'Home', services: 'Services', market: 'Marketplace', awards: 'Awards', dir: 'Directory', events: 'Events', edu: 'Education', contact: 'Contact', promo: 'Mobile money & bank payments planned', more: 'More from Salon Hub' },
+  en: { home: 'Home', services: 'Services', market: 'Marketplace', awards: 'Awards', dir: 'Directory', events: 'Events', edu: 'Education', contact: 'Contact',  more: 'More from Salon Hub' },
   sw: { home: 'Nyumbani', services: 'Huduma', market: 'Soko', awards: 'Tuzo', dir: 'Saraka', events: 'Matukio', edu: 'Elimu', contact: 'Wasiliana', promo: 'Malipo ya pesa ya simu na benki yamepangwa', more: 'Zaidi kutoka Salon Hub' },
 }
 const LINKS = [['/', 'home'], ['/services', 'services'], ['/shop', 'market'], ['/awards', 'awards'], ['/directory', 'dir'], ['/events', 'events'], ['/learn', 'edu'], ['/contact', 'contact']]
